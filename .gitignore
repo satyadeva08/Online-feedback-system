@@ -1,0 +1,16 @@
+# Compiled files
+*.class
+bin/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# IDE files
+.vscode/
+.idea/
+
+# OS junk
+Thumbs.db
+.DS_Store
